@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- antenna -->
+    <path android:strokeColor="#B9502B" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M54,36 Q55.5,30 54,25" />
+    <path android:fillColor="#FFD27A" android:pathData="M54,21.5 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <!-- body -->
+    <path android:fillColor="#E0703F" android:pathData="M54,56 m-25,0 a25,22 0 1,0 50,0 a25,22 0 1,0 -50,0" />
+    <!-- eyes -->
+    <path android:fillColor="#FFFFFF" android:pathData="M46,53 m-5,0 a5,6 0 1,0 10,0 a5,6 0 1,0 -10,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M62,53 m-5,0 a5,6 0 1,0 10,0 a5,6 0 1,0 -10,0" />
+    <path android:fillColor="#1E1B18" android:pathData="M47.5,54 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#1E1B18" android:pathData="M63.5,54 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- mouth -->
+    <path android:strokeColor="#5A2412" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M50,63 Q54,67 58,63" />
+</vector>
